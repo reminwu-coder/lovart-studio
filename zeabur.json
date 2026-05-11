@@ -1,0 +1,20 @@
+{
+  "build": {
+    "builder": "nixpacks",
+    "options": {
+      "buildCommand": "",
+      "installCommand": ""
+    }
+  },
+  "deploy": {
+    "rootDirectory": null,
+    "steps": [
+      {
+        "name": "Install dependencies",
+        "command": "npm install"
+      }
+    ],
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 10
+  }
+}
